@@ -1,4 +1,4 @@
-# ## Effective code review
+## Effective code review
 
 Start reviewing the code quickly on the order of hours, not days.The pull request raised for the code review should meet the below criteria's 
 
